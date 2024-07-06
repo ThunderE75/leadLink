@@ -1,0 +1,273 @@
+body {
+    margin: 0px;
+    padding: 0px;
+    background-color: hsl(0, 0%, 85%);
+}
+
+* {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* .poppins-light {
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.poppins-regular {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.poppins-semibold {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+}
+
+.poppins-bold {
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.poppins-black {
+    font-family: "Poppins", sans-serif;
+    font-weight: 900;
+    font-style: normal;
+}
+
+.poppins-light-italic {
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-style: italic;
+} */
+
+.header {
+    width: 100vw;
+    height: 20px;
+    padding: 20px 0px;
+
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+
+    position: sticky;
+    top: 0;
+    box-shadow: 0px 0px 10px hsl(0, 0%, 90%);
+
+}
+
+.logo {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    margin-left: 2rem;
+    margin-right: auto;
+}
+
+.logo-img {
+    width: 30px;
+    height: 30px;
+}
+
+.header-center {
+    display: flex;
+    /* gap: 16px; */
+    /* margin: none; */
+    flex-grow: 1;
+}
+
+.header-center input {
+    height: 1.2rem;
+    margin: 2px 16px;
+    border: none;
+    border-radius: 14px;
+    background-color: hsl(0, 0%, 92%);
+    width: 100%;
+    /* Make the input take the full width */
+    flex-grow: 1;
+    /* Allow the input to grow within the div */
+}
+
+
+.header-right {
+    display: flex;
+    flex-direction: row;
+    gap: 14px;
+    justify-content: center;
+    align-items: center;
+}
+
+.header-right img {
+    width: 25px;
+    height: 25px;
+    border-radius: 13px;
+    margin: 10px 10px;
+}
+
+a:link {
+    /* color: hsl(0, 0%, 20%); */
+    font-weight: 500;
+    text-decoration: none;
+}
+
+a:visited {
+    font-weight: 500;
+    text-decoration: none;
+}
+
+a:hover {
+    font-weight: 500;
+    text-decoration: none;
+}
+
+a:active {
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.sections-lcr{
+    display: flex;
+    flex-direction: row;
+
+}
+
+.left {
+    width: 20vw;
+}
+
+.center {
+    width: 50vw;
+    flex-grow: 1;
+}
+
+.right {
+    width: 20vw;
+}
+
+.card {
+    margin: 8px 8px;
+    padding: 4px 10px;
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 4px;
+}
+
+.profileImage {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    /* width: auto; */
+}
+
+.profileImage img {
+    width: 64px;
+    border-radius: 64px;
+    padding: 10px 0px;
+
+}
+
+.nameFollowHandle {
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+
+}
+
+.nameFollowHandle p {
+    font-weight: 600;
+    margin: 0 0;
+}
+
+.subtext {
+    font-size: .7rem;
+    margin: 0 0;
+}
+
+
+.nameFollow {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    /* align-items: center; */
+}
+
+
+.supporters {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 4px
+}
+
+.connect {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 6px;
+    align-items: center;
+}
+
+
+.cardHead {
+    padding: 6px 2px 0px 2px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 12px;
+}
+
+.cardTitle {
+    font-size: 1rem;
+    font-weight: 600;
+    margin: 0 0;
+}
+
+.cardSubtitle {
+    font-size: .7rem;
+    margin: 0 0;
+}
+
+.cardContent {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.userDisplayContainer img {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 40px;
+}
+
+.userDisplaytext h3 {
+    font-weight: 500;
+    font-size: .9rem;
+    margin: 0 0;
+    white-space: nowrap;
+    /* Prevents the text from wrapping to the next line */
+    overflow: hidden;
+    /* Ensures the overflowed text is hidden */
+    text-overflow: ellipsis;
+    /* Adds an ellipsis (...) at the point where the text overflows */
+
+}
+
+.userDisplaytext p {
+    font-size: .7rem;
+    margin: 0 0;
+}
+
+.userDisplayContainer {
+    padding: 6px 0px;
+    display: flex;
+    flex-direction: row;
+    gap: 6px;
+}
