@@ -47,20 +47,23 @@ body {
     font-style: italic;
 }
 
-
 .header {
-    width: 100vw;
+    width: 98vw;
     height: 20px;
     padding: 20px 0px;
+
     background-color: rgb(255, 255, 255);
     display: flex;
     flex-direction: row;
     justify-content: space-around;
 
+    position: sticky;
+    top: 0;
+    box-shadow: 0px 0px 10px hsl(0, 0%, 90%);
+
 }
 
 .logo {
-    color: navy;
     display: flex;
     gap: 16px;
     justify-content: center;
@@ -79,10 +82,20 @@ body {
     margin: auto;
 }
 
+.header-center a {
+    color: hsl(0, 0%, 20%);
+}
+
 .header-right {
-    display: flex;
-    gap: 16px;
     padding-right: 16px;
+}
+
+.header-right a {
+    padding: 4px 18px;
+}
+
+#login {
+    color: hsl(0, 0%, 20%);
 }
 
 .signup {
@@ -91,30 +104,117 @@ body {
     height: 30px;
     border: none;
     border-radius: 6px;
-    padding: 6px 6px;
-    width: 100px;
+    /* width: 100px; */
+}
+
+.signup a {
+    color: white;
 }
 
 a:link {
-    color: hsl(0, 0%, 20%);
+    /* color: hsl(0, 0%, 20%); */
     font-weight: 500;
     text-decoration: none;
 }
 
 a:visited {
-    color: hsl(0, 0%, 20%);
     font-weight: 500;
     text-decoration: none;
 }
 
 a:hover {
-    color: hsl(0, 0%, 20%);
     font-weight: 500;
     text-decoration: none;
 }
 
 a:active {
-    color: hsl(0, 0%, 20%);
     font-weight: 500;
     text-decoration: none;
+}
+
+.lander {
+    padding: 50px 0px 50px 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    height: 320px;
+}
+
+.leftLander {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.leftLander div h1 {
+    margin: 0px;
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+.getStarted {
+    font-family: "Poppins", sans-serif;
+    font-size: 1.1rem;
+    font-weight: 500;
+    background-color: hsl(227, 100%, 62%);
+    color: white;
+    height: auto;
+    border: none;
+    border-radius: 6px;
+    width: auto;
+    padding: 6px 14px;
+    cursor: pointer;
+}
+
+.heroLanding {
+    width: 300px;
+    height: 300px;
+    border: none;
+    border-radius: 50px;
+}
+
+.infoBar {
+    background-color: #e8f0fe;
+}
+
+.infoBarTitle {
+    font-size: 1rem;
+    text-align: center;
+    padding: 4px;
+}
+
+.infoSec {
+    display: flex;
+    flex-direction: row;
+    /* margin: auto; */
+    justify-content: space-around;
+    /* align-items: center; */
+}
+
+.infoBarBigText {
+    color: hsl(227, 100%, 62%);
+    font-size: 3rem;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    text-align: center;
+}
+
+.infoBarText {
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.footer {
+    background-color: hsl(0, 0%, 15%);
+    width: 100vw;
+    height: 400px;
+}
+
+.cprit {
+    color: hsl(0, 0%, 50%);
+    background-color: hsl(0, 0%, 15%);
+    text-align: center;
+    padding: 2px;
+    font: 1rem;
+    width: 98vw;
 }
